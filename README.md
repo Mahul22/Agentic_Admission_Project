@@ -44,8 +44,7 @@ streamlit run admin_app.py
 ## Admission Result Viewer
 <img width="796" height="269" alt="image" src="https://github.com/user-attachments/assets/f5d69e7f-9da3-4238-a98c-1f9d4cb9fbc9" />
 
-## Email Screenshot
-<img width="734" height="649" alt="image" src="https://github.com/user-attachments/assets/1dbc6fc5-3874-457b-9d1b-22710ab5bf4f" />
+
 
 ## Validator agent output
 <img width="799" height="372" alt="image" src="https://github.com/user-attachments/assets/f0d24abd-51d5-4c3e-9700-0713f28a7f98" />
